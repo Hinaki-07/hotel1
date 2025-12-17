@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スパ＆ウェルネス | LUMIÈRE TOKYO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Sans+JP:wght@200;300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 予約フローティングボタン -->
+    <a href="index.html#reservation" class="floating-reserve-btn visible">
+        <span>ご予約</span>
+    </a>
+
+    <!-- ヘッダー -->
+    <header class="header scrolled" id="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-main">LUMIÈRE</span>
+                <span class="logo-sub">TOKYO</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="concept.html">コンセプト</a></li>
+                <li><a href="rooms.html">客室</a></li>
+                <li><a href="dining.html">ダイニング</a></li>
+                <li><a href="spa.html" class="active">スパ</a></li>
+                <li><a href="index.html#access">アクセス</a></li>
+            </ul>
+            <a href="index.html#reservation" class="nav-reserve-btn">ご予約</a>
+            <button class="mobile-menu-btn" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- モバイルメニュー -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="concept.html">コンセプト</a></li>
+            <li><a href="rooms.html">客室</a></li>
+            <li><a href="dining.html">ダイニング</a></li>
+            <li><a href="spa.html">スパ</a></li>
+            <li><a href="index.html#access">アクセス</a></li>
+            <li><a href="index.html#reservation" class="mobile-reserve-btn">ご予約</a></li>
+        </ul>
+    </div>
+
+    <!-- ページヒーロー -->
+    <section class="page-hero">
+        <div class="page-hero-bg spa-hero-bg"></div>
+        <div class="page-hero-content">
+            <span class="page-hero-label">Spa & Wellness</span>
+            <h1 class="page-hero-title">スパ＆ウェルネス</h1>
+            <p class="page-hero-desc">心身を解き放つ、至福のリトリート</p>
+        </div>
+    </section>
+
+    <!-- メインコンテンツ -->
+    <main class="page-main">
+        <div class="container">
+            <!-- スパ紹介 -->
+            <section class="spa-intro">
+                <div class="spa-intro-content reveal">
+                    <p class="spa-intro-text">
+                        LUMIÈRE SPAは、都会の喧騒から離れた静寂の空間。
+                        厳選されたオーガニックプロダクトと熟練セラピストの手技が、
+                        深いリラクゼーションへと導きます。
+                    </p>
+                </div>
+            </section>
+
+            <!-- トリートメントメニュー -->
+            <section class="spa-treatments">
+                <div class="section-header">
+                    <span class="section-label">Treatments</span>
+                    <h2 class="section-title">トリートメントメニュー</h2>
+                </div>
+                
+                <!-- ボディトリートメント -->
+                <div class="treatment-category reveal">
+                    <h3 class="treatment-category-title">ボディトリートメント</h3>
+                    <div class="treatments-grid">
+                        <div class="treatment-item">
+                            <div class="treatment-header">
+                                <h4>シグネチャーマッサージ</h4>
+                                <span class="treatment-time">90分</span>
+                            </div>
+                            <p class="treatment-desc">
+                                オリジナルブレンドのアロマオイルを使用した
+                                全身マッサージ。心身のバランスを整えます。
+                            </p>
+                            <span class="treatment-price">¥28,000</span>
+                        </div>
+                        <div class="treatment-item">
+                            <div class="treatment-header">
+                                <h4>ディープティシュー</h4>
+                                <span class="treatment-time">60分 / 90分</span>
+                            </div>
+                            <p class="treatment-desc">
+                                強めの圧で筋肉の深層にアプローチ。
+                                肩こりや腰痛にお悩みの方におすすめ。
+                            </p>
+                            <span class="treatment-price">¥22,000 / ¥30,000</span>
+                        </div>
+                        <div class="treatment-item">
+                            <div class="treatment-header">
+                                <h4>ホットストーンセラピー</h4>
+                                <span class="treatment-time">90分</span>
+                            </div>
+                            <p class="treatment-desc">
+                                温めた玄武岩を使用し、体を芯から温めながら
+                                リラクゼーションを促します。
+                            </p>
+                            <span class="treatment-price">¥32,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- フェイシャルトリートメント -->
+                <div class="treatment-category reveal">
+                    <h3 class="treatment-category-title">フェイシャルトリートメント</h3>
+                    <div class="treatments-grid">
+                        <div class="treatment-item">
+                            <div class="treatment-header">
+                                <h4>リュミエール フェイシャル</h4>
+                                <span class="treatment-time">75分</span>
+                            </div>
+                            <p class="treatment-desc">
+                                お肌の状態に合わせたオーダーメイドの
+                                フェイシャルケア。輝く素肌へ導きます。
+                            </p>
+                            <span class="treatment-price">¥25,000</span>
+                        </div>
+                        <div class="treatment-item">
+                            <div class="treatment-header">
+                                <h4>アンチエイジングケア</h4>
+                                <span class="treatment-time">90分</span>
+                            </div>
+                            <p class="treatment-desc">
+                                最先端の美容成分とリフトアップマッサージで
+                                ハリと弾力のある肌へ。
+                            </p>
+                            <span class="treatment-price">¥35,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- スペシャルパッケージ -->
+                <div class="treatment-category reveal">
+                    <h3 class="treatment-category-title">スペシャルパッケージ</h3>
+                    <div class="treatments-grid">
+                        <div class="treatment-item featured">
+                            <div class="treatment-header">
+                                <h4>リュミエール ジャーニー</h4>
+                                <span class="treatment-time">180分</span>
+                            </div>
+                            <p class="treatment-desc">
+                                フルボディマッサージ、フェイシャル、
+                                ヘッドスパを組み合わせた究極のコース。
+                                光に包まれる至福の体験を。
+                            </p>
+                            <span class="treatment-price">¥55,000</span>
+                        </div>
+                        <div class="treatment-item">
+                            <div class="treatment-header">
+                                <h4>カップルリトリート</h4>
+                                <span class="treatment-time">120分</span>
+                            </div>
+                            <p class="treatment-desc">
+                                大切な方と一緒にスパ体験を。
+                                プライベートスイートでのペアトリートメント。
+                            </p>
+                            <span class="treatment-price">¥80,000（2名様）</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 施設 -->
+            <section class="spa-facilities">
+                <div class="section-header">
+                    <span class="section-label">Facilities</span>
+                    <h2 class="section-title">スパ施設</h2>
+                </div>
+                <div class="facilities-content">
+                    <div class="facility-card reveal">
+                        <div class="facility-image">
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #3d5a5a 0%, #2d4040 100%); aspect-ratio: 4/3;">
+                                <span>POOL</span>
+                            </div>
+                        </div>
+                        <div class="facility-info">
+                            <h3>インドアプール</h3>
+                            <p>20mの温水プール。天井からの自然光が水面に反射し、幻想的な空間を演出します。</p>
+                            <span class="facility-hours">6:00 - 22:00</span>
+                        </div>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-image">
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #4a6060 0%, #3d5a5a 100%); aspect-ratio: 4/3;">
+                                <span>SAUNA</span>
+                            </div>
+                        </div>
+                        <div class="facility-info">
+                            <h3>プライベートサウナ</h3>
+                            <p>フィンランド式サウナと水風呂を完備。完全プライベートでととのいを体験。</p>
+                            <span class="facility-hours">要予約 / 90分 ¥15,000</span>
+                        </div>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-image">
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #5a7070 0%, #4a6060 100%); aspect-ratio: 4/3;">
+                                <span>FITNESS</span>
+                            </div>
+                        </div>
+                        <div class="facility-info">
+                            <h3>フィットネスジム</h3>
+                            <p>最新のマシンを完備。パーソナルトレーナーによるセッションも承ります。</p>
+                            <span class="facility-hours">24時間（宿泊者専用）</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ご利用案内 -->
+            <section class="spa-info">
+                <div class="section-header">
+                    <span class="section-label">Information</span>
+                    <h2 class="section-title">ご利用案内</h2>
+                </div>
+                <div class="spa-info-content reveal">
+                    <div class="info-item">
+                        <h3>営業時間</h3>
+                        <p>10:00 - 21:00（最終受付 19:00）</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>ご予約</h3>
+                        <p>
+                            前日までのご予約をおすすめいたします。<br>
+                            お電話またはフロントにてお申し込みください。
+                        </p>
+                    </div>
+                    <div class="info-item">
+                        <h3>ご注意事項</h3>
+                        <ul>
+                            <li>18歳未満の方はご利用いただけません</li>
+                            <li>体調がすぐれない場合はお申し出ください</li>
+                            <li>キャンセルは前日17時までにお願いいたします</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- CTA セクション -->
+    <section class="page-cta">
+        <div class="container">
+            <h2 class="page-cta-title">癒しの時間を</h2>
+            <p class="page-cta-desc">心と体に極上のリラクゼーションを。</p>
+            <a href="index.html#reservation" class="btn btn-primary">スパを予約する</a>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-main">LUMIÈRE</span>
+                        <span class="logo-sub">TOKYO</span>
+                    </a>
+                    <p class="footer-tagline">光と静寂のサンクチュアリ</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>ホテル</h4>
+                        <ul>
+                            <li><a href="concept.html">コンセプト</a></li>
+                            <li><a href="rooms.html">客室</a></li>
+                            <li><a href="dining.html">ダイニング</a></li>
+                            <li><a href="spa.html">スパ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>ご案内</h4>
+                        <ul>
+                            <li><a href="index.html#access">アクセス</a></li>
+                            <li><a href="#">よくあるご質問</a></li>
+                            <li><a href="#">プライバシーポリシー</a></li>
+                            <li><a href="#">利用規約</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>お問い合わせ</h4>
+                        <ul>
+                            <li>TEL: 03-1234-5678</li>
+                            <li>info@lumiere-tokyo.jp</li>
+                        </ul>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                    <circle cx="12" cy="12" r="4"/>
+                                    <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LUMIÈRE TOKYO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

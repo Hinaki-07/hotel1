@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ダイニング | LUMIÈRE TOKYO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Sans+JP:wght@200;300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 予約フローティングボタン -->
+    <a href="index.html#reservation" class="floating-reserve-btn visible">
+        <span>ご予約</span>
+    </a>
+
+    <!-- ヘッダー -->
+    <header class="header scrolled" id="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-main">LUMIÈRE</span>
+                <span class="logo-sub">TOKYO</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="concept.html">コンセプト</a></li>
+                <li><a href="rooms.html">客室</a></li>
+                <li><a href="dining.html" class="active">ダイニング</a></li>
+                <li><a href="spa.html">スパ</a></li>
+                <li><a href="index.html#access">アクセス</a></li>
+            </ul>
+            <a href="index.html#reservation" class="nav-reserve-btn">ご予約</a>
+            <button class="mobile-menu-btn" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- モバイルメニュー -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="concept.html">コンセプト</a></li>
+            <li><a href="rooms.html">客室</a></li>
+            <li><a href="dining.html">ダイニング</a></li>
+            <li><a href="spa.html">スパ</a></li>
+            <li><a href="index.html#access">アクセス</a></li>
+            <li><a href="index.html#reservation" class="mobile-reserve-btn">ご予約</a></li>
+        </ul>
+    </div>
+
+    <!-- ページヒーロー -->
+    <section class="page-hero">
+        <div class="page-hero-bg dining-hero-bg"></div>
+        <div class="page-hero-content">
+            <span class="page-hero-label">Dining</span>
+            <h1 class="page-hero-title">ダイニング</h1>
+            <p class="page-hero-desc">五感を満たす美食体験</p>
+        </div>
+    </section>
+
+    <!-- メインコンテンツ -->
+    <main class="page-main">
+        <div class="container">
+            <!-- レストラン CIEL -->
+            <section class="restaurant-detail" id="ciel">
+                <div class="restaurant-content">
+                    <div class="restaurant-gallery reveal">
+                        <div class="restaurant-main-image">
+                            <div class="image-placeholder restaurant" style="aspect-ratio: 16/10;">
+                                <span>CIEL</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-sub-images">
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #1a1a2e 0%, #0f0f1a 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">CUISINE</span>
+                            </div>
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #16213e 0%, #1a1a2e 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">INTERIOR</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="restaurant-info reveal">
+                        <span class="restaurant-category">French Restaurant</span>
+                        <h2 class="restaurant-name">CIEL（シエル）</h2>
+                        <p class="restaurant-desc">
+                            最上階35階に位置するメインダイニング。
+                            フランス語で「空」を意味するCIELは、
+                            東京の夜景を見下ろしながら
+                            シェフ渾身のフランス料理をお楽しみいただけます。
+                        </p>
+                        <p class="restaurant-desc">
+                            伝統的なフランス料理の技法と
+                            日本の旬の食材が織りなす
+                            革新的なコース料理をご堪能ください。
+                        </p>
+                        <div class="restaurant-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">営業時間</span>
+                                <span class="meta-value">
+                                    朝食 7:00 - 10:00<br>
+                                    ディナー 17:30 - 22:00（L.O. 21:00）
+                                </span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">席数</span>
+                                <span class="meta-value">42席（個室2室）</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">ドレスコード</span>
+                                <span class="meta-value">スマートカジュアル</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-menu">
+                            <h3>コースメニュー</h3>
+                            <ul>
+                                <li><span>シグネチャーコース</span><span>¥18,000</span></li>
+                                <li><span>シェフおまかせコース</span><span>¥25,000</span></li>
+                                <li><span>スペシャルコース</span><span>¥35,000</span></li>
+                            </ul>
+                        </div>
+                        <a href="index.html#reservation" class="btn btn-primary">レストランを予約</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ラウンジ -->
+            <section class="restaurant-detail" id="lounge">
+                <div class="restaurant-content reverse">
+                    <div class="restaurant-gallery reveal">
+                        <div class="restaurant-main-image">
+                            <div class="image-placeholder lounge" style="aspect-ratio: 16/10;">
+                                <span>LUMIÈRE LOUNGE</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-sub-images">
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #2d2d44 0%, #1a1a2e 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">TEA SET</span>
+                            </div>
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #3d3d5c 0%, #2d2d44 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">COCKTAIL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="restaurant-info reveal">
+                        <span class="restaurant-category">Lounge & Bar</span>
+                        <h2 class="restaurant-name">LUMIÈRE LOUNGE</h2>
+                        <p class="restaurant-desc">
+                            ロビー階に位置するラウンジ＆バー。
+                            アフタヌーンティーから夜のカクテルまで、
+                            一日を通して優雅なひとときを
+                            お過ごしいただけます。
+                        </p>
+                        <p class="restaurant-desc">
+                            大きな窓から差し込む自然光と、
+                            洗練されたインテリアが調和した空間で
+                            特別な時間をお楽しみください。
+                        </p>
+                        <div class="restaurant-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">営業時間</span>
+                                <span class="meta-value">11:00 - 24:00（L.O. 23:30）</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">席数</span>
+                                <span class="meta-value">68席</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">ドレスコード</span>
+                                <span class="meta-value">カジュアル</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-menu">
+                            <h3>おすすめメニュー</h3>
+                            <ul>
+                                <li><span>アフタヌーンティーセット</span><span>¥6,500</span></li>
+                                <li><span>シグネチャーカクテル</span><span>¥2,200〜</span></li>
+                                <li><span>プレミアムウイスキー</span><span>¥3,500〜</span></li>
+                            </ul>
+                        </div>
+                        <a href="index.html#reservation" class="btn btn-primary">ラウンジを予約</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- インルームダイニング -->
+            <section class="inroom-dining">
+                <div class="section-header">
+                    <span class="section-label">In-Room Dining</span>
+                    <h2 class="section-title">インルームダイニング</h2>
+                </div>
+                <div class="inroom-content reveal">
+                    <p class="inroom-desc">
+                        24時間対応のルームサービスで、
+                        お部屋でゆっくりとお食事をお楽しみいただけます。
+                        朝食からディナー、軽食まで豊富なメニューをご用意しております。
+                    </p>
+                    <div class="inroom-features">
+                        <div class="inroom-feature">
+                            <span class="feature-icon">✦</span>
+                            <span>24時間対応</span>
+                        </div>
+                        <div class="inroom-feature">
+                            <span class="feature-icon">✦</span>
+                            <span>朝食セット ¥4,500〜</span>
+                        </div>
+                        <div class="inroom-feature">
+                            <span class="feature-icon">✦</span>
+                            <span>コース料理のご提供可</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- プライベートダイニング -->
+            <section class="private-dining">
+                <div class="private-dining-content">
+                    <div class="private-dining-image reveal">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #2c3e50 0%, #1a252f 100%); aspect-ratio: 4/3;">
+                            <span>PRIVATE DINING</span>
+                        </div>
+                    </div>
+                    <div class="private-dining-info reveal">
+                        <span class="section-label">Private Dining</span>
+                        <h2 class="section-title" style="text-align: left;">プライベートダイニング</h2>
+                        <p>
+                            特別な日のお祝いや接待に、
+                            完全個室のプライベートダイニングルームを
+                            ご用意しております。
+                        </p>
+                        <ul class="private-features">
+                            <li>6名様〜12名様対応</li>
+                            <li>専属シェフによる特別コース</li>
+                            <li>ソムリエによるワインペアリング</li>
+                            <li>お祝い・記念日の演出</li>
+                        </ul>
+                        <p class="private-note">
+                            ※ご予約は3日前までにお電話にてお申し込みください。
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- CTA セクション -->
+    <section class="page-cta">
+        <div class="container">
+            <h2 class="page-cta-title">美食の時間を</h2>
+            <p class="page-cta-desc">シェフ自慢の料理とともに、特別なひとときを。</p>
+            <a href="index.html#reservation" class="btn btn-primary">ご予約はこちら</a>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-main">LUMIÈRE</span>
+                        <span class="logo-sub">TOKYO</span>
+                    </a>
+                    <p class="footer-tagline">光と静寂のサンクチュアリ</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>ホテル</h4>
+                        <ul>
+                            <li><a href="concept.html">コンセプト</a></li>
+                            <li><a href="rooms.html">客室</a></li>
+                            <li><a href="dining.html">ダイニング</a></li>
+                            <li><a href="spa.html">スパ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>ご案内</h4>
+                        <ul>
+                            <li><a href="index.html#access">アクセス</a></li>
+                            <li><a href="#">よくあるご質問</a></li>
+                            <li><a href="#">プライバシーポリシー</a></li>
+                            <li><a href="#">利用規約</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>お問い合わせ</h4>
+                        <ul>
+                            <li>TEL: 03-1234-5678</li>
+                            <li>info@lumiere-tokyo.jp</li>
+                        </ul>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                    <circle cx="12" cy="12" r="4"/>
+                                    <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LUMIÈRE TOKYO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

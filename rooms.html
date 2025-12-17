@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>客室 | LUMIÈRE TOKYO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Sans+JP:wght@200;300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 予約フローティングボタン -->
+    <a href="index.html#reservation" class="floating-reserve-btn visible">
+        <span>ご予約</span>
+    </a>
+
+    <!-- ヘッダー -->
+    <header class="header scrolled" id="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-main">LUMIÈRE</span>
+                <span class="logo-sub">TOKYO</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="concept.html">コンセプト</a></li>
+                <li><a href="rooms.html" class="active">客室</a></li>
+                <li><a href="dining.html">ダイニング</a></li>
+                <li><a href="spa.html">スパ</a></li>
+                <li><a href="index.html#access">アクセス</a></li>
+            </ul>
+            <a href="index.html#reservation" class="nav-reserve-btn">ご予約</a>
+            <button class="mobile-menu-btn" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- モバイルメニュー -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="concept.html">コンセプト</a></li>
+            <li><a href="rooms.html">客室</a></li>
+            <li><a href="dining.html">ダイニング</a></li>
+            <li><a href="spa.html">スパ</a></li>
+            <li><a href="index.html#access">アクセス</a></li>
+            <li><a href="index.html#reservation" class="mobile-reserve-btn">ご予約</a></li>
+        </ul>
+    </div>
+
+    <!-- ページヒーロー -->
+    <section class="page-hero">
+        <div class="page-hero-bg rooms-hero-bg"></div>
+        <div class="page-hero-content">
+            <span class="page-hero-label">Rooms</span>
+            <h1 class="page-hero-title">客室</h1>
+            <p class="page-hero-desc">洗練されたデザインと最上のくつろぎ</p>
+        </div>
+    </section>
+
+    <!-- メインコンテンツ -->
+    <main class="page-main">
+        <div class="container">
+            <!-- 客室紹介 -->
+            <section class="rooms-intro">
+                <div class="rooms-intro-content reveal">
+                    <p class="rooms-intro-text">
+                        全客室から東京の街並みを一望できる眺望と、
+                        上質な素材にこだわったインテリア。
+                        LUMIÈRE TOKYOの客室は、
+                        お客様に最高のくつろぎをお届けします。
+                    </p>
+                </div>
+            </section>
+
+            <!-- スーペリアルーム -->
+            <section class="room-detail" id="superior">
+                <div class="room-detail-content">
+                    <div class="room-detail-gallery reveal">
+                        <div class="room-main-image">
+                            <div class="image-placeholder superior" style="aspect-ratio: 16/10;">
+                                <span>SUPERIOR ROOM</span>
+                            </div>
+                        </div>
+                        <div class="room-sub-images">
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #3d566e 0%, #2c3e50 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">BATHROOM</span>
+                            </div>
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">VIEW</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="room-detail-info reveal">
+                        <span class="room-detail-label">Superior Room</span>
+                        <h2 class="room-detail-name">スーペリアルーム</h2>
+                        <p class="room-detail-price">¥48,000〜 <span>/ 1泊</span></p>
+                        <p class="room-detail-desc">
+                            シンプルながらも上質な素材を用いた客室。
+                            大きな窓から東京の街並みを一望でき、
+                            ビジネスにもレジャーにも最適な空間です。
+                        </p>
+                        <div class="room-detail-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">広さ</span>
+                                <span class="spec-value">45㎡</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">定員</span>
+                                <span class="spec-value">2名</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">ベッド</span>
+                                <span class="spec-value">キング 1台 / ツイン</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">フロア</span>
+                                <span class="spec-value">10F - 20F</span>
+                            </div>
+                        </div>
+                        <a href="index.html#reservation" class="btn btn-primary">このお部屋を予約</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- デラックスルーム -->
+            <section class="room-detail" id="deluxe">
+                <div class="room-detail-content reverse">
+                    <div class="room-detail-gallery reveal">
+                        <div class="room-main-image">
+                            <div class="image-placeholder deluxe" style="aspect-ratio: 16/10;">
+                                <span>DELUXE ROOM</span>
+                            </div>
+                        </div>
+                        <div class="room-sub-images">
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #4a6380 0%, #34495e 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">LIVING</span>
+                            </div>
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #3d566e 0%, #2c3e50 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">BATHROOM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="room-detail-info reveal">
+                        <span class="room-detail-label">Deluxe Room</span>
+                        <h2 class="room-detail-name">デラックスルーム</h2>
+                        <p class="room-detail-price">¥72,000〜 <span>/ 1泊</span></p>
+                        <p class="room-detail-desc">
+                            広々としたリビングエリアを備えた贅沢な空間。
+                            特別な記念日やゆったりとした滞在に
+                            ふさわしい設えをご用意しています。
+                        </p>
+                        <div class="room-detail-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">広さ</span>
+                                <span class="spec-value">62㎡</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">定員</span>
+                                <span class="spec-value">2名</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">ベッド</span>
+                                <span class="spec-value">キング 1台</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">フロア</span>
+                                <span class="spec-value">21F - 30F</span>
+                            </div>
+                        </div>
+                        <a href="index.html#reservation" class="btn btn-primary">このお部屋を予約</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- プレミアムスイート -->
+            <section class="room-detail" id="suite">
+                <div class="room-detail-content">
+                    <div class="room-detail-gallery reveal">
+                        <div class="room-main-image">
+                            <div class="image-placeholder suite" style="aspect-ratio: 16/10;">
+                                <span>PREMIUM SUITE</span>
+                            </div>
+                        </div>
+                        <div class="room-sub-images">
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #5a7a9a 0%, #4a6380 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">BEDROOM</span>
+                            </div>
+                            <div class="image-placeholder" style="background: linear-gradient(135deg, #4a6380 0%, #34495e 100%); aspect-ratio: 1;">
+                                <span style="font-size: 12px;">TERRACE</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="room-detail-info reveal">
+                        <span class="room-detail-label">Premium Suite</span>
+                        <h2 class="room-detail-name">プレミアムスイート</h2>
+                        <p class="room-detail-price">¥120,000〜 <span>/ 1泊</span></p>
+                        <p class="room-detail-desc">
+                            最上階に位置する当ホテル最高峰の客室。
+                            専用バトラーサービスと
+                            プライベートテラスで極上の体験を。
+                        </p>
+                        <div class="room-detail-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">広さ</span>
+                                <span class="spec-value">95㎡</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">定員</span>
+                                <span class="spec-value">3名</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">ベッド</span>
+                                <span class="spec-value">キング 1台 + ソファベッド</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">フロア</span>
+                                <span class="spec-value">31F - 35F</span>
+                            </div>
+                        </div>
+                        <a href="index.html#reservation" class="btn btn-primary">このお部屋を予約</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- アメニティ -->
+            <section class="room-amenities">
+                <div class="section-header">
+                    <span class="section-label">Amenities</span>
+                    <h2 class="section-title">客室アメニティ</h2>
+                </div>
+                <div class="amenities-grid reveal">
+                    <div class="amenity-category">
+                        <h3>バスルーム</h3>
+                        <ul>
+                            <li>オリジナルバスアメニティ</li>
+                            <li>バスローブ・スリッパ</li>
+                            <li>ヘアドライヤー</li>
+                            <li>レインシャワー</li>
+                        </ul>
+                    </div>
+                    <div class="amenity-category">
+                        <h3>ベッドルーム</h3>
+                        <ul>
+                            <li>高品質リネン</li>
+                            <li>羽毛布団</li>
+                            <li>枕メニュー</li>
+                            <li>ナイトウェア</li>
+                        </ul>
+                    </div>
+                    <div class="amenity-category">
+                        <h3>設備</h3>
+                        <ul>
+                            <li>55インチ4Kテレビ</li>
+                            <li>高速Wi-Fi</li>
+                            <li>Bluetoothスピーカー</li>
+                            <li>セーフティボックス</li>
+                        </ul>
+                    </div>
+                    <div class="amenity-category">
+                        <h3>サービス</h3>
+                        <ul>
+                            <li>ミニバー</li>
+                            <li>ネスプレッソマシン</li>
+                            <li>ターンダウンサービス</li>
+                            <li>24時間ルームサービス</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- CTA セクション -->
+    <section class="page-cta">
+        <div class="container">
+            <h2 class="page-cta-title">最高のくつろぎを</h2>
+            <p class="page-cta-desc">あなたに最適なお部屋をお選びください。</p>
+            <a href="index.html#reservation" class="btn btn-primary">ご予約はこちら</a>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-main">LUMIÈRE</span>
+                        <span class="logo-sub">TOKYO</span>
+                    </a>
+                    <p class="footer-tagline">光と静寂のサンクチュアリ</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>ホテル</h4>
+                        <ul>
+                            <li><a href="concept.html">コンセプト</a></li>
+                            <li><a href="rooms.html">客室</a></li>
+                            <li><a href="dining.html">ダイニング</a></li>
+                            <li><a href="spa.html">スパ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>ご案内</h4>
+                        <ul>
+                            <li><a href="index.html#access">アクセス</a></li>
+                            <li><a href="#">よくあるご質問</a></li>
+                            <li><a href="#">プライバシーポリシー</a></li>
+                            <li><a href="#">利用規約</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>お問い合わせ</h4>
+                        <ul>
+                            <li>TEL: 03-1234-5678</li>
+                            <li>info@lumiere-tokyo.jp</li>
+                        </ul>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                    <circle cx="12" cy="12" r="4"/>
+                                    <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LUMIÈRE TOKYO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
